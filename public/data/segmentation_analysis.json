@@ -1,242 +1,314 @@
 {
   "South Africa": {
     "By Form": {
-      "Liquid Sodium Isobutyl Xanthate": {},
-      "Solid Sodium Isobutyl Xanthate (pellets, powder)": {}
+      "Crystalline Lead Nitrate": {},
+      "Powdered Lead Nitrate": {},
+      "Solution / Liquid Lead Nitrate": {},
+      "Granular Lead Nitrate": {}
     },
     "By Grade": {
-      "Technical Grade": {},
-      "Research / High-Purity Grade": {}
+      "Industrial / Technical Grade": {},
+      "Metallurgical Grade": {},
+      "High-Purity Grade": {},
+      "Laboratory / Analytical Grade": {}
     },
     "By Application in Gold Mining": {
-      "Flotation Collector for Sulfide Gold Ores": {},
-      "Flotation in Polymetallic Gold Ores": {}
+      "Activator for Sulfide Gold Ores (Pyrite and Arsenopyrite)": {},
+      "Depressant Control in Polymetallic Gold Ores": {},
+      "Activator in Refractory Gold Pre-treatment Circuits": {},
+      "Modifier in Scavenger and Cleaner Flotation Stages": {}
     },
-    "By Application Environment / Use Case": {
-      "Primary Gold Flotation Circuits": {},
-      "Gold-Copper / Polymetallic Flotation Circuits": {},
-      "Refractory Gold Ore Flotation": {},
-      "Metallurgical Testwork / Laboratory Use": {}
+    "By Procurement Channel": {
+      "Direct Supply to Gold Mining Companies": {},
+      "Through Mining Chemical Distributors": {},
+      "Through Reagent / Process Chemical Suppliers": {},
+      "Through Regional Industrial Chemical Traders": {}
     }
   },
   "Ghana": {
     "By Form": {
-      "Liquid Sodium Isobutyl Xanthate": {},
-      "Solid Sodium Isobutyl Xanthate (pellets, powder)": {}
+      "Crystalline Lead Nitrate": {},
+      "Powdered Lead Nitrate": {},
+      "Solution / Liquid Lead Nitrate": {},
+      "Granular Lead Nitrate": {}
     },
     "By Grade": {
-      "Technical Grade": {},
-      "Research / High-Purity Grade": {}
+      "Industrial / Technical Grade": {},
+      "Metallurgical Grade": {},
+      "High-Purity Grade": {},
+      "Laboratory / Analytical Grade": {}
     },
     "By Application in Gold Mining": {
-      "Flotation Collector for Sulfide Gold Ores": {},
-      "Flotation in Polymetallic Gold Ores": {}
+      "Activator for Sulfide Gold Ores (Pyrite and Arsenopyrite)": {},
+      "Depressant Control in Polymetallic Gold Ores": {},
+      "Activator in Refractory Gold Pre-treatment Circuits": {},
+      "Modifier in Scavenger and Cleaner Flotation Stages": {}
     },
-    "By Application Environment / Use Case": {
-      "Primary Gold Flotation Circuits": {},
-      "Gold-Copper / Polymetallic Flotation Circuits": {},
-      "Refractory Gold Ore Flotation": {},
-      "Metallurgical Testwork / Laboratory Use": {}
+    "By Procurement Channel": {
+      "Direct Supply to Gold Mining Companies": {},
+      "Through Mining Chemical Distributors": {},
+      "Through Reagent / Process Chemical Suppliers": {},
+      "Through Regional Industrial Chemical Traders": {}
     }
   },
   "Mali": {
     "By Form": {
-      "Liquid Sodium Isobutyl Xanthate": {},
-      "Solid Sodium Isobutyl Xanthate (pellets, powder)": {}
+      "Crystalline Lead Nitrate": {},
+      "Powdered Lead Nitrate": {},
+      "Solution / Liquid Lead Nitrate": {},
+      "Granular Lead Nitrate": {}
     },
     "By Grade": {
-      "Technical Grade": {},
-      "Research / High-Purity Grade": {}
+      "Industrial / Technical Grade": {},
+      "Metallurgical Grade": {},
+      "High-Purity Grade": {},
+      "Laboratory / Analytical Grade": {}
     },
     "By Application in Gold Mining": {
-      "Flotation Collector for Sulfide Gold Ores": {},
-      "Flotation in Polymetallic Gold Ores": {}
+      "Activator for Sulfide Gold Ores (Pyrite and Arsenopyrite)": {},
+      "Depressant Control in Polymetallic Gold Ores": {},
+      "Activator in Refractory Gold Pre-treatment Circuits": {},
+      "Modifier in Scavenger and Cleaner Flotation Stages": {}
     },
-    "By Application Environment / Use Case": {
-      "Primary Gold Flotation Circuits": {},
-      "Gold-Copper / Polymetallic Flotation Circuits": {},
-      "Refractory Gold Ore Flotation": {},
-      "Metallurgical Testwork / Laboratory Use": {}
+    "By Procurement Channel": {
+      "Direct Supply to Gold Mining Companies": {},
+      "Through Mining Chemical Distributors": {},
+      "Through Reagent / Process Chemical Suppliers": {},
+      "Through Regional Industrial Chemical Traders": {}
     }
   },
   "Burkina Faso": {
     "By Form": {
-      "Liquid Sodium Isobutyl Xanthate": {},
-      "Solid Sodium Isobutyl Xanthate (pellets, powder)": {}
+      "Crystalline Lead Nitrate": {},
+      "Powdered Lead Nitrate": {},
+      "Solution / Liquid Lead Nitrate": {},
+      "Granular Lead Nitrate": {}
     },
     "By Grade": {
-      "Technical Grade": {},
-      "Research / High-Purity Grade": {}
+      "Industrial / Technical Grade": {},
+      "Metallurgical Grade": {},
+      "High-Purity Grade": {},
+      "Laboratory / Analytical Grade": {}
     },
     "By Application in Gold Mining": {
-      "Flotation Collector for Sulfide Gold Ores": {},
-      "Flotation in Polymetallic Gold Ores": {}
+      "Activator for Sulfide Gold Ores (Pyrite and Arsenopyrite)": {},
+      "Depressant Control in Polymetallic Gold Ores": {},
+      "Activator in Refractory Gold Pre-treatment Circuits": {},
+      "Modifier in Scavenger and Cleaner Flotation Stages": {}
     },
-    "By Application Environment / Use Case": {
-      "Primary Gold Flotation Circuits": {},
-      "Gold-Copper / Polymetallic Flotation Circuits": {},
-      "Refractory Gold Ore Flotation": {},
-      "Metallurgical Testwork / Laboratory Use": {}
+    "By Procurement Channel": {
+      "Direct Supply to Gold Mining Companies": {},
+      "Through Mining Chemical Distributors": {},
+      "Through Reagent / Process Chemical Suppliers": {},
+      "Through Regional Industrial Chemical Traders": {}
     }
   },
   "Tanzania": {
     "By Form": {
-      "Liquid Sodium Isobutyl Xanthate": {},
-      "Solid Sodium Isobutyl Xanthate (pellets, powder)": {}
+      "Crystalline Lead Nitrate": {},
+      "Powdered Lead Nitrate": {},
+      "Solution / Liquid Lead Nitrate": {},
+      "Granular Lead Nitrate": {}
     },
     "By Grade": {
-      "Technical Grade": {},
-      "Research / High-Purity Grade": {}
+      "Industrial / Technical Grade": {},
+      "Metallurgical Grade": {},
+      "High-Purity Grade": {},
+      "Laboratory / Analytical Grade": {}
     },
     "By Application in Gold Mining": {
-      "Flotation Collector for Sulfide Gold Ores": {},
-      "Flotation in Polymetallic Gold Ores": {}
+      "Activator for Sulfide Gold Ores (Pyrite and Arsenopyrite)": {},
+      "Depressant Control in Polymetallic Gold Ores": {},
+      "Activator in Refractory Gold Pre-treatment Circuits": {},
+      "Modifier in Scavenger and Cleaner Flotation Stages": {}
     },
-    "By Application Environment / Use Case": {
-      "Primary Gold Flotation Circuits": {},
-      "Gold-Copper / Polymetallic Flotation Circuits": {},
-      "Refractory Gold Ore Flotation": {},
-      "Metallurgical Testwork / Laboratory Use": {}
+    "By Procurement Channel": {
+      "Direct Supply to Gold Mining Companies": {},
+      "Through Mining Chemical Distributors": {},
+      "Through Reagent / Process Chemical Suppliers": {},
+      "Through Regional Industrial Chemical Traders": {}
     }
   },
   "Côte d'Ivoire": {
     "By Form": {
-      "Liquid Sodium Isobutyl Xanthate": {},
-      "Solid Sodium Isobutyl Xanthate (pellets, powder)": {}
+      "Crystalline Lead Nitrate": {},
+      "Powdered Lead Nitrate": {},
+      "Solution / Liquid Lead Nitrate": {},
+      "Granular Lead Nitrate": {}
     },
     "By Grade": {
-      "Technical Grade": {},
-      "Research / High-Purity Grade": {}
+      "Industrial / Technical Grade": {},
+      "Metallurgical Grade": {},
+      "High-Purity Grade": {},
+      "Laboratory / Analytical Grade": {}
     },
     "By Application in Gold Mining": {
-      "Flotation Collector for Sulfide Gold Ores": {},
-      "Flotation in Polymetallic Gold Ores": {}
+      "Activator for Sulfide Gold Ores (Pyrite and Arsenopyrite)": {},
+      "Depressant Control in Polymetallic Gold Ores": {},
+      "Activator in Refractory Gold Pre-treatment Circuits": {},
+      "Modifier in Scavenger and Cleaner Flotation Stages": {}
     },
-    "By Application Environment / Use Case": {
-      "Primary Gold Flotation Circuits": {},
-      "Gold-Copper / Polymetallic Flotation Circuits": {},
-      "Refractory Gold Ore Flotation": {},
-      "Metallurgical Testwork / Laboratory Use": {}
+    "By Procurement Channel": {
+      "Direct Supply to Gold Mining Companies": {},
+      "Through Mining Chemical Distributors": {},
+      "Through Reagent / Process Chemical Suppliers": {},
+      "Through Regional Industrial Chemical Traders": {}
     }
   },
   "Zimbabwe": {
     "By Form": {
-      "Liquid Sodium Isobutyl Xanthate": {},
-      "Solid Sodium Isobutyl Xanthate (pellets, powder)": {}
+      "Crystalline Lead Nitrate": {},
+      "Powdered Lead Nitrate": {},
+      "Solution / Liquid Lead Nitrate": {},
+      "Granular Lead Nitrate": {}
     },
     "By Grade": {
-      "Technical Grade": {},
-      "Research / High-Purity Grade": {}
+      "Industrial / Technical Grade": {},
+      "Metallurgical Grade": {},
+      "High-Purity Grade": {},
+      "Laboratory / Analytical Grade": {}
     },
     "By Application in Gold Mining": {
-      "Flotation Collector for Sulfide Gold Ores": {},
-      "Flotation in Polymetallic Gold Ores": {}
+      "Activator for Sulfide Gold Ores (Pyrite and Arsenopyrite)": {},
+      "Depressant Control in Polymetallic Gold Ores": {},
+      "Activator in Refractory Gold Pre-treatment Circuits": {},
+      "Modifier in Scavenger and Cleaner Flotation Stages": {}
     },
-    "By Application Environment / Use Case": {
-      "Primary Gold Flotation Circuits": {},
-      "Gold-Copper / Polymetallic Flotation Circuits": {},
-      "Refractory Gold Ore Flotation": {},
-      "Metallurgical Testwork / Laboratory Use": {}
+    "By Procurement Channel": {
+      "Direct Supply to Gold Mining Companies": {},
+      "Through Mining Chemical Distributors": {},
+      "Through Reagent / Process Chemical Suppliers": {},
+      "Through Regional Industrial Chemical Traders": {}
     }
   },
   "Democratic Republic of the Congo": {
     "By Form": {
-      "Liquid Sodium Isobutyl Xanthate": {},
-      "Solid Sodium Isobutyl Xanthate (pellets, powder)": {}
+      "Crystalline Lead Nitrate": {},
+      "Powdered Lead Nitrate": {},
+      "Solution / Liquid Lead Nitrate": {},
+      "Granular Lead Nitrate": {}
     },
     "By Grade": {
-      "Technical Grade": {},
-      "Research / High-Purity Grade": {}
+      "Industrial / Technical Grade": {},
+      "Metallurgical Grade": {},
+      "High-Purity Grade": {},
+      "Laboratory / Analytical Grade": {}
     },
     "By Application in Gold Mining": {
-      "Flotation Collector for Sulfide Gold Ores": {},
-      "Flotation in Polymetallic Gold Ores": {}
+      "Activator for Sulfide Gold Ores (Pyrite and Arsenopyrite)": {},
+      "Depressant Control in Polymetallic Gold Ores": {},
+      "Activator in Refractory Gold Pre-treatment Circuits": {},
+      "Modifier in Scavenger and Cleaner Flotation Stages": {}
     },
-    "By Application Environment / Use Case": {
-      "Primary Gold Flotation Circuits": {},
-      "Gold-Copper / Polymetallic Flotation Circuits": {},
-      "Refractory Gold Ore Flotation": {},
-      "Metallurgical Testwork / Laboratory Use": {}
+    "By Procurement Channel": {
+      "Direct Supply to Gold Mining Companies": {},
+      "Through Mining Chemical Distributors": {},
+      "Through Reagent / Process Chemical Suppliers": {},
+      "Through Regional Industrial Chemical Traders": {}
     }
   },
   "Guinea": {
     "By Form": {
-      "Liquid Sodium Isobutyl Xanthate": {},
-      "Solid Sodium Isobutyl Xanthate (pellets, powder)": {}
+      "Crystalline Lead Nitrate": {},
+      "Powdered Lead Nitrate": {},
+      "Solution / Liquid Lead Nitrate": {},
+      "Granular Lead Nitrate": {}
     },
     "By Grade": {
-      "Technical Grade": {},
-      "Research / High-Purity Grade": {}
+      "Industrial / Technical Grade": {},
+      "Metallurgical Grade": {},
+      "High-Purity Grade": {},
+      "Laboratory / Analytical Grade": {}
     },
     "By Application in Gold Mining": {
-      "Flotation Collector for Sulfide Gold Ores": {},
-      "Flotation in Polymetallic Gold Ores": {}
+      "Activator for Sulfide Gold Ores (Pyrite and Arsenopyrite)": {},
+      "Depressant Control in Polymetallic Gold Ores": {},
+      "Activator in Refractory Gold Pre-treatment Circuits": {},
+      "Modifier in Scavenger and Cleaner Flotation Stages": {}
     },
-    "By Application Environment / Use Case": {
-      "Primary Gold Flotation Circuits": {},
-      "Gold-Copper / Polymetallic Flotation Circuits": {},
-      "Refractory Gold Ore Flotation": {},
-      "Metallurgical Testwork / Laboratory Use": {}
+    "By Procurement Channel": {
+      "Direct Supply to Gold Mining Companies": {},
+      "Through Mining Chemical Distributors": {},
+      "Through Reagent / Process Chemical Suppliers": {},
+      "Through Regional Industrial Chemical Traders": {}
     }
   },
   "Sudan": {
     "By Form": {
-      "Liquid Sodium Isobutyl Xanthate": {},
-      "Solid Sodium Isobutyl Xanthate (pellets, powder)": {}
+      "Crystalline Lead Nitrate": {},
+      "Powdered Lead Nitrate": {},
+      "Solution / Liquid Lead Nitrate": {},
+      "Granular Lead Nitrate": {}
     },
     "By Grade": {
-      "Technical Grade": {},
-      "Research / High-Purity Grade": {}
+      "Industrial / Technical Grade": {},
+      "Metallurgical Grade": {},
+      "High-Purity Grade": {},
+      "Laboratory / Analytical Grade": {}
     },
     "By Application in Gold Mining": {
-      "Flotation Collector for Sulfide Gold Ores": {},
-      "Flotation in Polymetallic Gold Ores": {}
+      "Activator for Sulfide Gold Ores (Pyrite and Arsenopyrite)": {},
+      "Depressant Control in Polymetallic Gold Ores": {},
+      "Activator in Refractory Gold Pre-treatment Circuits": {},
+      "Modifier in Scavenger and Cleaner Flotation Stages": {}
     },
-    "By Application Environment / Use Case": {
-      "Primary Gold Flotation Circuits": {},
-      "Gold-Copper / Polymetallic Flotation Circuits": {},
-      "Refractory Gold Ore Flotation": {},
-      "Metallurgical Testwork / Laboratory Use": {}
+    "By Procurement Channel": {
+      "Direct Supply to Gold Mining Companies": {},
+      "Through Mining Chemical Distributors": {},
+      "Through Reagent / Process Chemical Suppliers": {},
+      "Through Regional Industrial Chemical Traders": {}
     }
   },
   "Russia": {
     "By Form": {
-      "Liquid Sodium Isobutyl Xanthate": {},
-      "Solid Sodium Isobutyl Xanthate (pellets, powder)": {}
+      "Crystalline Lead Nitrate": {},
+      "Powdered Lead Nitrate": {},
+      "Solution / Liquid Lead Nitrate": {},
+      "Granular Lead Nitrate": {}
     },
     "By Grade": {
-      "Technical Grade": {},
-      "Research / High-Purity Grade": {}
+      "Industrial / Technical Grade": {},
+      "Metallurgical Grade": {},
+      "High-Purity Grade": {},
+      "Laboratory / Analytical Grade": {}
     },
     "By Application in Gold Mining": {
-      "Flotation Collector for Sulfide Gold Ores": {},
-      "Flotation in Polymetallic Gold Ores": {}
+      "Activator for Sulfide Gold Ores (Pyrite and Arsenopyrite)": {},
+      "Depressant Control in Polymetallic Gold Ores": {},
+      "Activator in Refractory Gold Pre-treatment Circuits": {},
+      "Modifier in Scavenger and Cleaner Flotation Stages": {}
     },
-    "By Application Environment / Use Case": {
-      "Primary Gold Flotation Circuits": {},
-      "Gold-Copper / Polymetallic Flotation Circuits": {},
-      "Refractory Gold Ore Flotation": {},
-      "Metallurgical Testwork / Laboratory Use": {}
+    "By Procurement Channel": {
+      "Direct Supply to Gold Mining Companies": {},
+      "Through Mining Chemical Distributors": {},
+      "Through Reagent / Process Chemical Suppliers": {},
+      "Through Regional Industrial Chemical Traders": {}
     }
   },
   "Australia": {
     "By Form": {
-      "Liquid Sodium Isobutyl Xanthate": {},
-      "Solid Sodium Isobutyl Xanthate (pellets, powder)": {}
+      "Crystalline Lead Nitrate": {},
+      "Powdered Lead Nitrate": {},
+      "Solution / Liquid Lead Nitrate": {},
+      "Granular Lead Nitrate": {}
     },
     "By Grade": {
-      "Technical Grade": {},
-      "Research / High-Purity Grade": {}
+      "Industrial / Technical Grade": {},
+      "Metallurgical Grade": {},
+      "High-Purity Grade": {},
+      "Laboratory / Analytical Grade": {}
     },
     "By Application in Gold Mining": {
-      "Flotation Collector for Sulfide Gold Ores": {},
-      "Flotation in Polymetallic Gold Ores": {}
+      "Activator for Sulfide Gold Ores (Pyrite and Arsenopyrite)": {},
+      "Depressant Control in Polymetallic Gold Ores": {},
+      "Activator in Refractory Gold Pre-treatment Circuits": {},
+      "Modifier in Scavenger and Cleaner Flotation Stages": {}
     },
-    "By Application Environment / Use Case": {
-      "Primary Gold Flotation Circuits": {},
-      "Gold-Copper / Polymetallic Flotation Circuits": {},
-      "Refractory Gold Ore Flotation": {},
-      "Metallurgical Testwork / Laboratory Use": {}
+    "By Procurement Channel": {
+      "Direct Supply to Gold Mining Companies": {},
+      "Through Mining Chemical Distributors": {},
+      "Through Reagent / Process Chemical Suppliers": {},
+      "Through Regional Industrial Chemical Traders": {}
     }
   }
 }

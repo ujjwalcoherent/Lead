@@ -212,7 +212,7 @@ export default function DashboardPage() {
                 Coherent Dashboard
               </h1>
               <h2 className="text-sm text-black">
-                {dashboardName || 'Sodium Isobutyl Xanthate (SIBX) Market Assessment'}
+                {dashboardName || 'Lead Nitrate Market Assessment in Gold Mining'}
               </h2>
             </div>
           </div>
